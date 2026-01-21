@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>myTunes Player</title>
+    <link rel="stylesheet" type="text/css" href="src/css/app.css">
+</head>
+
+<body>
+
+    <div class="sidebar">
+        <div class="logo"><a id="nav-home" onclick="showHome()">myTunes <span>🎵</span></a></div>
+        <div class="nav-links">
+            <a id="nav-home" class="active" onclick="showHome()">🏠 Home</a>
+            <a id="nav-search" href="#">🔍 Search</a>
+            <a id="nav-lib" onclick="showLibrary()">📚 Your Library</a>
+            <a id="nav-liked" onclick="showLiked()">❤️ Liked Songs</a>
+            <hr>
+            <button class="blend-btn" onclick="openBlend()">👥 Blend (Invite)</button>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <div class="header">
+            <h2 id="pageTitle">Good Evening</h2>
+            <div class="user-profile">👤 <span>Guest</span></div>
+        </div>
+
+        <div id="homeView">
+            <h3 class="section-heading">Featured Albums</h3>
+            <div class="grid-container " id="albumGridContainer"></div>
+        </div>
+
+        <div id="albumDetailView" class="list-view-container">
+            <button class="back-btn" onclick="showHome()">← Back</button>
+            <h2 id="albumTitleDisplay" class="section-title" style="font-size: 28px; border-bottom: none;">Album Title
+            </h2>
+            <div id="albumSongsContainer"></div>
+        </div>
+
+        <div id="libraryView" class="grid-container " style="display: none;"></div>
+        <div id="likedView" class="list-view-container">
+            <h2 class="section-title">❤️ Liked Songs</h2>
+            <div id="likedSongsContainer"></div>
+        </div>
+    </div>
+
+    <div id="blendModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeBlend()">&times;</span>
+
+            <h2 style="margin-top:0; color: white;">👥 Create a Blend</h2>
+            <p style="font-size: 14px; color: #ccc; margin-bottom: 25px;">
+                Invite a friend to blend your music tastes into one shared playlist.
+            </p>
+
+            <div class="invite-box ">
+                <label>Invite Link:</label>
+                <div class="invite-row">
+                    <input type="text" value="https://mytunes.app/blend/invite/u/SoundByte" id="blendLinkInput"
+                        class="invite-input" readonly>
+                    <button class="copy-btn">Copy</button>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 20px;">
+                <p style="font-size: 12px; color: #777;">*Link expires in 24 hours</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="player-bar">
+        <div class="player-left">
+            <img id="playerImg" src="https://via.placeholder.com/50" alt="Art">
+            <div>
+                <b id="playerTitle" style="display:block; font-size: 14px;">Select a Song</b>
+                <span id="playerArtist" style="font-size: 12px; color: #aaa;">myTunes</span>
+            </div>
+        </div>
+        <div class="player-center">
+            <audio id="audioControl" controls>
+                <source src="" type="audio">
+            </audio>
+        </div>
+    </div>
+
+    <script src="src/js/app.js"></script>
+</body>
+
+</html>

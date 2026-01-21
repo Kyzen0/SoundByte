@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>myTunes Blend (Premium)</title>
+    <link rel="stylesheet" type="text/css" href="src/css/app.css">
+    <style>
+        .blend-header {
+            text-align: center;
+            padding: 40px;
+            background: linear-gradient(45deg, #2d0b59, #d03c3c);
+            border-radius: 15px;
+            margin-bottom: 30px;
+        }
+
+        .match-score {
+            font-size: 40px;
+            font-weight: bold;
+            color: white;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="sidebar">
+        <div class="logo">myTunes <span>🎵</span></div>
+        <div class="nav-links">
+            <a href="app.html">🏠 Home</a>
+            <a href="#">🔍 Search</a>
+            <a href="#">📚 Your Library</a>
+            <a href="#">❤️ Liked Songs</a>
+            <hr>
+            <a href="#" class="active" style="color: #d03c3c;">👥 Your Blend</a>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <div class="header">
+            <h2 id="pageTitle">Premium Blend</h2>
+            <div class="user-profile">👤 Premium User</div>
+        </div>
+
+        <div class="blend-header">
+            <div class="match-score">92% Match</div>
+            <p>Zain + Ishant Blend • Updated daily based on your shared taste.</p>
+            <button class="blend-btn" style="width: 200px; background: white; color: #d03c3c;">Play Blend</button>
+        </div>
+
+        <div class="list-view-container" style="display: block;">
+            <h3 class="section-heading">Shared Top Songs</h3>
+
+            <div class="song-item clearfix">
+                <div class="song-info"><b>1. Blinding Lights</b><span>The Weeknd • Matches both tastes</span></div>
+                <div class="play-icon">▶</div>
+            </div>
+
+            <div class="song-item clearfix">
+                <div class="song-info"><b>2. Starboy</b><span>The Weeknd • Ali listens to this</span></div>
+                <div class="play-icon">▶</div>
+            </div>
+
+            <div class="song-item clearfix">
+                <div class="song-info"><b>3. Night Trouble</b><span>Petit Biscuit • Zain listens to this</span></div>
+                <div class="play-icon">▶</div>
+            </div>
+
+            <div class="song-item clearfix">
+                <div class="song-info"><b>4. Stressed Out</b><span>Twenty One Pilots • Shared favorite</span></div>
+                <div class="play-icon">▶</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="player-bar">
+        <div class="player-left">
+            <img src="https://via.placeholder.com/50" alt="Art">
+            <div><b style="display:block; font-size: 14px;">Blinding Lights</b><span
+                    style="font-size: 12px; color: #aaa;">The Weeknd</span></div>
+        </div>
+        <div class="player-center">
+            <audio controls></audio>
+        </div>
+    </div>
+    <script src="src/js/app.js"></script>
+</body>
+
+</html>
